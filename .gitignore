@@ -1,1 +1,5 @@
 .venv/
+venv/
+path/to/venv/
+__pycache__/
+.ipynb_checkpoints/.venv/
